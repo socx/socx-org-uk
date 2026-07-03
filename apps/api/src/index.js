@@ -6,7 +6,7 @@ const port = Number(process.env.API_PORT) || 3002;
 
 app.use(cors({ origin: process.env.CORS_ORIGIN || 'http://localhost:5172' }));
 
-app.get('/health', (_req, res) => {
+app.get('/api/health', (_req, res) => {
   res.json({
     status: 'ok',
     service: 'socx-api',
